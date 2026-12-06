@@ -2,7 +2,7 @@
 
 **I'm a Grok user and a big fan of Tesla, SpaceX and xAI. I build AI projects because AI is the future.**
 
-I like turning ideas into working tools: Grok-powered apps, SpaceX and Tesla fan tools, Minecraft + AI experiments, small machine-learning models written from scratch, and smart-home helpers for US homes. My projects are open source (MIT) and come with tests.
+I like turning ideas into working tools: Grok-powered apps, SpaceX and Tesla fan tools, small machine-learning models written from scratch, and smart-home helpers for US homes. My projects are open source (MIT) and come with tests.
 
 - 🤖 Building with the **xAI Grok API**
 - 🚀 Following every **SpaceX** launch and **Starship** flight
@@ -10,7 +10,7 @@ I like turning ideas into working tools: Grok-powered apps, SpaceX and Tesla fan
 - ⛏️ Running my own **Minecraft** server
 - 🐦 On X: [@Lowemalone123](https://x.com/Lowemalone123)
 
-## Projects (33)
+## Projects (28)
 
 ### 🤖 Grok tools
 
@@ -36,16 +36,6 @@ I like turning ideas into working tools: Grok-powered apps, SpaceX and Tesla fan
 | [grok-cron-explainer](https://github.com/lowemalone141-afk/grok-cron-explainer) | Cron to plain English and back with the xAI Grok API, validated locally with croniter, plus next run times and an offline describer. |
 | [grok-regex-lab](https://github.com/lowemalone141-afk/grok-regex-lab) | Natural language to regex with the xAI Grok API, verified locally against your should-match / should-not-match examples with an auto-retry loop. |
 | [grok-sql-buddy](https://github.com/lowemalone141-afk/grok-sql-buddy) | Ask a SQLite database questions in plain English. Grok writes the SQL; a parser, read-only connection and authorizer keep your data safe. |
-
-### ⛏️ Minecraft + AI
-
-| Project | What it does |
-|---|---|
-| [grok-datapack-builder](https://github.com/lowemalone141-afk/grok-datapack-builder) | Generate version-correct Minecraft datapacks (1.20-1.21.5) from a JSON spec or a plain-English idea via Grok, with validation |
-| [grok-npc-villagers](https://github.com/lowemalone141-afk/grok-npc-villagers) | Paper plugin: villager NPCs that hold in-character conversations through the xAI Grok API (with offline mode) |
-| [mc-crash-explainer](https://github.com/lowemalone141-afk/mc-crash-explainer) | Explain Minecraft crash reports, latest.log and JVM hs_err logs in plain English: offline rule engine + xAI Grok |
-| [mc-log-insights](https://github.com/lowemalone141-afk/mc-log-insights) | Minecraft server log analyzer: playtime, lag spikes, grouped errors, chat stats + an anonymized AI admin report from Grok |
-| [mc-rcon-grok](https://github.com/lowemalone141-afk/mc-rcon-grok) | Minecraft RCON console with a Grok AI admin assistant: plain English to commands, guarded by a safety policy |
 
 ### 🚀 Tesla / SpaceX / space
 
