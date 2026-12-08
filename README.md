@@ -10,7 +10,7 @@ I like turning ideas into working tools: Grok-powered apps, SpaceX and Tesla fan
 - ⛏️ Running my own **Minecraft** server
 - 🐦 On X: [@Lowemalone123](https://x.com/Lowemalone123)
 
-## Projects (28)
+## Projects (52)
 
 ### 🤖 Grok tools
 
@@ -33,9 +33,33 @@ I like turning ideas into working tools: Grok-powered apps, SpaceX and Tesla fan
 
 | Project | What it does |
 |---|---|
+| [grok-api-mock-server](https://github.com/lowemalone141-afk/grok-api-mock-server) | Describe an API in plain English; get an OpenAPI 3.1 spec from Grok and a running FastAPI mock server with realistic responses. |
+| [grok-budget-categorizer](https://github.com/lowemalone141-afk/grok-budget-categorizer) | Categorize US bank/card CSV exports (Chase, Bank of America, Wells Fargo, Capital One, Amex; USD) with local rules + Grok for unknowns, plus monthly summaries. |
+| [grok-chart-from-text](https://github.com/lowemalone141-afk/grok-chart-from-text) | Describe a chart in plain English; Grok returns a JSON chart spec that is validated locally against your columns and rendered with matplotlib. |
 | [grok-cron-explainer](https://github.com/lowemalone141-afk/grok-cron-explainer) | Cron to plain English and back with the xAI Grok API, validated locally with croniter, plus next run times and an offline describer. |
+| [grok-csv-insights](https://github.com/lowemalone141-afk/grok-csv-insights) | Profile a CSV locally with pandas (types, missing values, outliers, correlations); Grok writes a findings report grounded only in the computed stats. |
+| [grok-data-cleaner](https://github.com/lowemalone141-afk/grok-data-cleaner) | Grok proposes a JSON cleaning plan (dedupe, trim, type fixes, date normalization); preview the diff, then apply locally only after you confirm. |
+| [grok-dockerfile-doctor](https://github.com/lowemalone141-afk/grok-dockerfile-doctor) | Lint Dockerfiles with 21 local hadolint-style rules, then let Grok write an improved Dockerfile with a diff and before/after score. |
+| [grok-easy-read-extension](https://github.com/lowemalone141-afk/grok-easy-read-extension) | Chrome extension (MV3) that rewrites selected text or a whole article at simple/standard/expert reading level in the side panel. xAI Grok API. |
+| [grok-email-triage](https://github.com/lowemalone141-afk/grok-email-triage) | Read-only local email triage: classify .eml/.mbox into urgent/reply/read-later/newsletter with reasons. Never sends mail. xAI Grok API. |
+| [grok-flashcards](https://github.com/lowemalone141-afk/grok-flashcards) | Turn markdown/text notes into deduplicated Q&A flashcards; export Anki-importable TSV, CSV or a plain format. xAI Grok API. |
+| [grok-focus-journal](https://github.com/lowemalone141-afk/grok-focus-journal) | Terminal pomodoro timer with tailored end-of-session reflection prompts and an AI daily recap. Rich + xAI Grok API. |
+| [grok-habit-coach](https://github.com/lowemalone141-afk/grok-habit-coach) | CLI habit tracker with SQLite, locally computed streaks and a weekly AI reflection from your logs. xAI Grok API. |
+| [grok-issue-labeler-action](https://github.com/lowemalone141-afk/grok-issue-labeler-action) | GitHub Action that labels new issues with Grok, restricted to the label set you configure. Zero dependencies. |
+| [grok-json-schema-forge](https://github.com/lowemalone141-afk/grok-json-schema-forge) | Describe your data in plain English; get a JSON Schema (2020-12) and realistic sample records, validated with jsonschema before output. |
+| [grok-log-detective](https://github.com/lowemalone141-afk/grok-log-detective) | Cluster log lines locally with Drain-style template mining, then ask Grok for root-cause hypotheses. Markdown incident report. |
+| [grok-meal-planner](https://github.com/lowemalone141-afk/grok-meal-planner) | US weekly meal planner: USD budget, US units and a shopping list grouped by store section, with Trader Joe's, Kroger, Walmart and Costco profiles. xAI Grok API. |
+| [grok-prompt-bench](https://github.com/lowemalone141-afk/grok-prompt-bench) | Compare prompt variants over a test set with exact, regex, contains, JSON and LLM-judge scorers; outputs a ranked leaderboard. |
+| [grok-pytest-gen](https://github.com/lowemalone141-afk/grok-pytest-gen) | Generate pytest tests for a Python module with Grok, run them in a sandbox dir, and keep only the tests that pass. |
 | [grok-regex-lab](https://github.com/lowemalone141-afk/grok-regex-lab) | Natural language to regex with the xAI Grok API, verified locally against your should-match / should-not-match examples with an auto-retry loop. |
+| [grok-sentiment-dashboard](https://github.com/lowemalone141-afk/grok-sentiment-dashboard) | Streamlit dashboard that scores sentiment and themes for a column of texts with Grok, with batching, dedup and a SQLite cache. |
+| [grok-shell-explain](https://github.com/lowemalone141-afk/grok-shell-explain) | Explain shell commands piece by piece and get command suggestions from Grok, with a local danger detector (rm -rf, dd, fork bombs, curl\|sh). |
+| [grok-smart-renamer](https://github.com/lowemalone141-afk/grok-smart-renamer) | Batch-rename files to descriptive names suggested by Grok from their contents and metadata. Dry-run by default, with an undo log. |
 | [grok-sql-buddy](https://github.com/lowemalone141-afk/grok-sql-buddy) | Ask a SQLite database questions in plain English. Grok writes the SQL; a parser, read-only connection and authorizer keep your data safe. |
+| [grok-synthetic-data](https://github.com/lowemalone141-afk/grok-synthetic-data) | Plain-English description to typed schema with Grok, then constraint-checked synthetic data (types, ranges, uniqueness) as CSV or JSONL. |
+| [grok-tab-organizer](https://github.com/lowemalone141-afk/grok-tab-organizer) | Chrome extension (MV3) that groups your open tabs into named, colored tab groups by topic with the xAI Grok API. |
+| [grok-workflow-runner](https://github.com/lowemalone141-afk/grok-workflow-runner) | YAML workflows mixing shell-free Python steps and Grok LLM steps, with variables, foreach, retries with backoff and a dry-run mode. |
+| [grok-write-coach](https://github.com/lowemalone141-afk/grok-write-coach) | English writing assistant web app: grammar, clarity and tone (formal, casual, persuasive) with inline, explained edits. FastAPI + xAI Grok API. |
 
 ### 🚀 Tesla / SpaceX / space
 
